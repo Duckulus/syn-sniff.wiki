@@ -10,6 +10,8 @@ SynSniffApi api = SynSniff.getApi();
 
 At the moment the API provides a `FingerprintService` which lets you retrieve detailed information about the players Fingerprint and a prediction of their Operating System.
 
+Check out the [Javadoc](https://www.javadoc.io/doc/io.github.duckulus/syn-sniff/latest/io/github/duckulus/synsniff/api/SynSniffApi.html) for detailed information.
+
 ## Example
 
 Here is a simple plugin which prints a Players predicted Operating System on Join
