@@ -28,5 +28,5 @@ public final class SynSniffTestplugin extends JavaPlugin implements Listener {
     getLogger().info("%s joined using %s".formatted(e.getPlayer().getName(), os.name()));
   }
 
-
+}
 ```
