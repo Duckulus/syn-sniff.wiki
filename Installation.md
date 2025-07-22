@@ -4,7 +4,7 @@ The `syn-sniff` API is designed as a **compile-only** dependency. It is provided
 
 The plugin is published on Maven Central:
 
-![Maven Central Version](https://img.shields.io/maven-central/v/io.github.duckulus/syn-sniff)
+![Maven Central Version](https://img.shields.io/maven-central/v/io.github.duckulus/syn-sniff?link=https%3A%2F%2Fcentral.sonatype.com%2Fartifact%2Fio.github.duckulus%2Fsyn-sniff%2Foverview)
 
 Artifact: [`io.github.duckulus:syn-sniff`](https://central.sonatype.com/artifact/io.github.duckulus/syn-sniff/overview)
 
