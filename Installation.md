@@ -1,0 +1,39 @@
+# API Installation
+
+The `syn-sniff` API is designed as a **compile-only** dependency. It is provided at runtime when the plugin is installed on the server.
+
+## Step 1: Add as a Dependency
+
+The plugin is published on Maven Central:
+
+![Maven Central Version](https://img.shields.io/maven-central/v/io.github.duckulus/syn-sniff)
+
+Artifact: [`io.github.duckulus:syn-sniff`](https://central.sonatype.com/artifact/io.github.duckulus/syn-sniff/overview)
+
+
+
+### Maven
+
+```xml
+<dependency>
+  <groupId>io.github.duckulus</groupId>
+  <artifactId>syn-sniff</artifactId>
+  <version>REPLACE_WITH_LATEST</version>
+  <scope>provided</scope>
+</dependency>
+```
+
+### Gradle (Kotlin)
+
+```kts
+dependencies {
+  compileOnly("io.github.duckulus:syn-sniff:REPLACE_WITH_LATEST")
+}
+```
+
+## Step 2: plugin.yml
+
+Make sure to declare the dependency in `plugin.yml`
+```yml
+depend: [SynSniff]
+```
