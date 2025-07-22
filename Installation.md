@@ -1,5 +1,3 @@
-# API Installation
-
 The `syn-sniff` API is designed as a **compile-only** dependency. It is provided at runtime when the plugin is installed on the server.
 
 ## Step 1: Add as a Dependency
@@ -35,5 +33,5 @@ dependencies {
 
 Make sure to declare the dependency in `plugin.yml`
 ```yml
-depend: [SynSniff]
+depend: [ SynSniff ]
 ```
