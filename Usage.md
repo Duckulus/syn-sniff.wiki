@@ -24,7 +24,7 @@ public final class SynSniffTestplugin extends JavaPlugin implements Listener {
 
   @EventHandler
   public void onPlayerJoin(PlayerJoinEvent e) {
-    OS os = SynSniff.getApi().getFingerprintService().getPredictedOperatingSystem(e.getPlayer());
+    OS os = SynSniff.getApi().getFingerprintService().getPredictedOperatingSystem(e.getPlayer().getUniqueId());
     getLogger().info("%s joined using %s".formatted(e.getPlayer().getName(), os.name()));
   }
 
