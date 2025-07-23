@@ -12,7 +12,7 @@ Check out the [Javadoc](https://www.javadoc.io/doc/io.github.duckulus/syn-sniff/
 
 # Example
 
-Here is a simple plugin which prints a players predicted Operating System on Join
+Here is a simple Paper plugin which prints a players predicted Operating System on Join
 
 ```java
 public final class SynSniffTestplugin extends JavaPlugin implements Listener {
